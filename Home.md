@@ -38,8 +38,8 @@
 
 * Routine access to cislunar space
 
-* * Space tourism ( days to weeks )
-* * Study abroad missions ( 3 - 6 months )
+   * Space tourism ( days to weeks )
+   * Study abroad missions ( 3 - 6 months )
 
 ## 2026
 
