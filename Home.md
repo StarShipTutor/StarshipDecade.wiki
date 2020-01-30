@@ -28,12 +28,12 @@
 ## 2024
 
 * Orbital and Cislunar operations
-Long duration crew ( months )
+* Long duration crew ( months )
 * Point to Point operational
 * Transmars test
 
-* **Musk - Mars Cargo
+* **Musk** - Mars Cargo
 
 ## 2025
 
-* **Musk - Mars Crew
+* **Musk** - Mars Crew
