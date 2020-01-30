@@ -23,7 +23,7 @@
 * Short duration crew ( weeks )
 * Point to Point operational demonstrations
 
-* Musk - Dear Moon
+* **Musk** - Dear Moon
 
 ## 2024
 
@@ -32,8 +32,8 @@ Long duration crew ( months )
 * Point to Point operational
 * Transmars test
 
-* Musk - Mars Cargo
+* **Musk - Mars Cargo
 
 ## 2025
 
-* Musk - Mars Crew
+* **Musk - Mars Crew
