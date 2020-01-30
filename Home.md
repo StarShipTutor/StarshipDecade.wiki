@@ -13,12 +13,14 @@
 ## 2022
 
 * Orbital testing
+* Crew testing
 * First Cislunar test
 * Point to Point testing
 
 ## 2023
 
 * Orbital and Cislunar testing
+* Short duration crew ( weeks )
 * Point to Point operational demonstrations
 
 * Musk - Dear Moon
@@ -26,6 +28,7 @@
 ## 2024
 
 * Orbital and Cislunar operations
+Long duration crew ( months )
 * Point to Point operational
 * Transmars test
 
