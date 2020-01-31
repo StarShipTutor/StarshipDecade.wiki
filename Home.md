@@ -17,7 +17,7 @@
 * Crew testing
 * Point to Point testing
 * First Cislunar test
-* Lunar LZ landed site survey(s)
+* Lunar LZ surface site survey(s)
 * Mars LZ orbital site survey
 
 ## 2023
@@ -25,7 +25,7 @@
 * Orbital and Cislunar testing
 * Point to Point operational demonstrations
 * Short duration crew ( weeks )
-* Lunar LZ landed site survey(s)
+* Lunar LZ surface site survey(s)
 * Mars LZ orbital site survey
 
 * **Musk** - Dear Moon
@@ -35,9 +35,9 @@
 * Orbital and Cislunar operations
 * Point to Point operational
 * Long duration crew ( months )
-* Lunar LZ landed site preparation
+* Lunar LZ site preparation
 * Transmars test
-* Mars LZ landed site survey(s)
+* Mars LZ surface site survey(s)
 
 * **Musk** - Mars Cargo
 
@@ -48,8 +48,8 @@
    * Space tourism ( days to weeks )
    * Study abroad missions ( 3 - 6 months )
 
-* Lunar LZ landed site preparation
-* Mars LZ landed site survey(s)
+* Lunar LZ site preparation
+* Mars LZ surface site survey(s)
 
 ## 2026
 
@@ -59,7 +59,7 @@
    * Study abroad missions ( 3 - 6 months )
 
 * Starship Lunar LZ landing site demonstration
-* Mars LZ landed site preparation
+* Mars LZ site preparation
 
 * **Musk** - Mars Crew
 
@@ -70,8 +70,8 @@
    * Space tourism ( days to weeks )
    * Study abroad missions ( 3 - 6 months )
 
-* Starship Lunar LZ landing site Development
-* Mars LZ landed site preparation
+* Starship Lunar LZ landing site development
+* Mars LZ site preparation
 
 ## 2028
 
@@ -80,13 +80,18 @@
    * Space tourism ( days to weeks )
    * Study abroad missions ( 3 - 6 months )
 
-* Starship Lunar LZ landing site Development
-* Mars LZ landing site preparation
+* Starship Lunar LZ site(s) development
+* Mars LZ site preparation
 
 
 ## 2029
 
+* Starship Lunar LZ site(s) opperational
+* Mars LZ site development
 
 ## 2030
 
+* Starship Lunar site(s) opperational
+* Mars LZ site demonstration
 
+* Asteroid Tour ( fully refueled starship demonstration )
