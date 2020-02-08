@@ -47,6 +47,7 @@
 
    * Space tourism ( days to weeks )
    * Study abroad missions ( 3 - 6 months )
+   * Hubble Resupply Mission
 
 * Lunar LZ site preparation
 * Mars LZ surface site survey(s)
@@ -94,4 +95,6 @@
 * Starship Lunar site(s) opperational
 * Mars LZ site demonstration
 
-* Asteroid Tour ( fully refueled starship demonstration )
+   * Asteroid Tour ( fully refueled starship demonstration )
+   * Hubble Resupply Mission
+   * James Web Resupply Mission
