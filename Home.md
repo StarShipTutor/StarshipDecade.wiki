@@ -10,7 +10,7 @@
 * Orbital testing
 * Point to Point testing
 * Polar LZ development
-* Lunar LZ orbital site survey
+* Lunar LZ site surveys
 
 ## 2022
 
@@ -20,17 +20,17 @@
 * Polar supply flights 
 * Polar Proving Ground development 
 * First Cislunar test
-* Lunar LZ surface site survey(s)
-* Mars LZ orbital site survey
+* Lunar LZ orbital site survey
+* Mars LZ site surveys
 
 ## 2023
 
 * Orbital and Cislunar testing
 * Point to Point operational
-* Polar supply flights 
+* Polar supply flights operational
 * Polar Proving Ground - First Winter Campaign 
 * Short duration crew ( weeks )
-* Lunar LZ surface site survey(s)
+* Lunar LZ orbital site survey(s)
 * Mars LZ orbital site survey
 
 * **Musk** - Dear Moon
