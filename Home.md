@@ -2,7 +2,7 @@
 
 This Wiki will track the actual test flight, missions and milestones as Starship transforms humanity's access to space and creates us as a multi planet species.
 
-The [Startship Mission]()s site will catalog ideas and plans for possible Starship missions throughout the solar system.
+The [Startship Missions](https://github.com/crubble/starshipMissions/wiki) site will catalog ideas and plans for possible Starship missions throughout the solar system.
 
 ## 2020
 
