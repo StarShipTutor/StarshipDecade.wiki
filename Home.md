@@ -2,7 +2,7 @@
 
 This Wiki will track the actual test flights, missions and milestones as Starship transforms humanity's access to space and transforms humanity to a multi planet species.
 
-The [Startship Missions](https://github.com/crubble/starshipMissions/wiki) site will catalog ideas and plans for possible Starship missions throughout the solar system.
+The [Starship Missions](https://github.com/crubble/starshipMissions/wiki) site will catalog ideas and plans for possible Starship missions throughout the solar system.
 
 ## Starship Manifested Missions
 
