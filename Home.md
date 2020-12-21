@@ -13,6 +13,10 @@ The [Starship Missions](https://github.com/crubble/starshipMissions/wiki) site w
 * Suborbital testing
 * Two hops and one almost landing
 
+***
+
+From here this is just my personal guess as to how the Starship Decade will unfold.
+
 ## 2021
 
 * Orbital testing
